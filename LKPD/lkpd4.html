@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+	</head>
+	<body>
+		<script>
+			//LKPD 4 NO 1//
+			let PABP = 70;
+			let MTK = 82;
+			let DPK = 77;
+			const rata_rata = (PABP + MTK + DPK) / 3;
+			if (rata_rata > 80 && rata_rata <= 100) {
+				console.log("grade a");
+			} else if (rata_rata > 75 && rata_rata < 79) {
+				console.log("grade b");
+			} else if (rata_rata > 65 && rata_rata < 74) {
+				console.log("grade c");
+			} else if (rata_rata > 45 && rata_rata < 64) {
+				console.log("grade d");
+			} else if (rata_rata > 0 && rata_rata < 44) {
+				console.log("grade e");
+			} else {
+				console.log("grade k");
+			}
+
+			//LKPD 4 NO 2//
+			let kode = 22505197803;
+			let g = Math.floor(kode / 10000000000); //10 digit 0//
+			//untuk dapet yang paling depan di g//
+			let dd = Math.floor((kode / 1000000000) % 100); //9 digit 0//
+			//untuk mencari dua nilai 25//
+			let mm = Math.floor((kode / 1000000) % 100); //6 digit 0//
+			//untuk mencari bulan pada nilai 05//
+			let yyyy = Math.floor((kode / 100) % 10000);
+			let nn = Math.floor((kode % 1000000000) % 100);
+
+			switch (mm) {
+				case 1:
+					bulan = "januari";
+					break;
+				case 2:
+					bulan = "februari";
+					break;
+				case 3:
+					bulan = "Maret";
+					break;
+				case 4:
+					bulan = "April";
+					break;
+				case 5:
+					bulan = "mei";
+					break;
+				case 6:
+					bulan = "juni";
+					break;
+				case 7:
+					bulan = "juli";
+					break;
+				case 8:
+					bulan = "agustus";
+					break;
+				case 9:
+					bulan = "september";
+					break;
+				case 10:
+					bulan = "oktober";
+					break;
+				case 11:
+					bulan = "november";
+					break;
+				case 12:
+					bulan = "desember";
+					break;
+			}
+			console.log("golongan adalah", g);
+			console.log("tanggal", dd);
+			console.log("yaitu bulan", bulan, mm);
+			console.log("tahun", yyyy);
+			console.log("no urutan  karyawan", nn);
+
+			//LKPD 4 NO 3//
+			let jam = 1;
+			let menit = 59;
+			let detik = 59;
+
+			if (detik + 1 == 60) {
+				detik = 0;
+				menit++;
+				if (menit == 60) {
+					menit = 0;
+					jam++;
+					if (jam == 24) {
+						jam = 0;
+						menit = 0;
+						detik = 0;
+					}
+				}
+			} else {
+				menit++;
+			}
+			console.log(`jam: ${jam}, menit: ${menit}, detik: ${detik}`);
+		</script>
+	</body>
+</html>
